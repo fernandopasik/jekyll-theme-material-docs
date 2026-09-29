@@ -2,7 +2,7 @@
 /LICENSE
 _includes/content.html
 **/_layouts/compress.html
-*.lock
+**/*.lock
 _site
 .jekyll-cache
 vendor

@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Setup Node
         uses: fernandopasik/actions/setup-node@main
 
@@ -29,7 +29,7 @@ jobs:
     needs: install
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Setup Node
         uses: fernandopasik/actions/setup-node@main
       - name: Check Format
@@ -41,7 +41,7 @@ jobs:
     needs: install
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Setup Node
         uses: fernandopasik/actions/setup-node@main
       - name: Lint
@@ -55,7 +55,7 @@ jobs:
       - lint
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Setup Node
         uses: fernandopasik/actions/setup-node@main
       - name: Setup Ruby

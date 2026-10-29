@@ -1,10 +1,13 @@
 import markdown from '@eslint/markdown';
 import prettier from 'eslint-config-prettier';
 import { configs as ymlConfigs } from 'eslint-plugin-yml';
-import { defineConfig } from 'eslint/config';
+import { defineConfig, includeIgnoreFile } from 'eslint/config';
+import { fileURLToPath } from 'node:url';
+
+const gitignorePath = fileURLToPath(new URL('.gitignore', import.meta.url));
 
 export default defineConfig([
-  { ignores: ['_site', '.jekyll-cache', 'vendor'] },
+  includeIgnoreFile(gitignorePath, { gitignoreResolution: true }),
   {
     extends: [markdown.configs.recommended, markdown.configs.processor],
     files: ['**/*.md'],

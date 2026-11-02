@@ -2,12 +2,12 @@ title: Material Docs
 description: >
   Jekyll theme for documentation 📝 built with material web components
 
-# lang: en
-# twitter: fernandopasik
+# # lang: en
+# # twitter: fernandopasik
 
-# author:
-#   name: Fernando Pasik
-#   url: https://fernandopasik.com
+# # author:
+# #   name: Fernando Pasik
+# #   url: https://fernandopasik.com
 
 main_nav:
   - title: Get Started
@@ -32,7 +32,7 @@ sass:
   style: compressed
 
 plugins:
-  # already included in github, but to enable local dev
+  # Already included in github, but to enable local dev
   - jekyll-github-metadata
   - jekyll-seo-tag
 

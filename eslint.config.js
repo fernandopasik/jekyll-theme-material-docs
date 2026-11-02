@@ -15,7 +15,7 @@ export default defineConfig([
   },
   {
     extends: [ymlConfigs.standard, ymlConfigs.prettier],
-    files: ['*.yaml', '*.yml'],
+    files: ['**/*.yaml', '**/*.yml'],
   },
   prettier,
 ]);

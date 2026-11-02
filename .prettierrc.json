@@ -1,4 +1,13 @@
 {
-  "plugins": ["prettier-plugin-pkg", "prettier-plugin-sh"],
+  "iniSpaceAroundEquals": true,
+  "jsonRecursiveSort": true,
+  "jsonSortOrder": "{\"extends\": null, \"/.*/\": \"lexical\"}",
+  "plugins": [
+    "prettier-plugin-ini",
+    "prettier-plugin-pkg",
+    "prettier-plugin-sh",
+    "prettier-plugin-sort-json"
+  ],
+  "proseWrap": "always",
   "singleQuote": true
 }
